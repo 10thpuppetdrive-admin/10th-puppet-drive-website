@@ -128,6 +128,37 @@
       gtag('js', new Date());
       gtag('config', 'G-QTNYTXD2XT');
     </script>
+<style>
+
+/* 10th Puppet Drive Cinematic Banner V6 — isolated styles */
+#tpd-cinema{margin-top:80px;--tpd-gold:#ffb669;position:relative;isolation:isolate;width:100%;min-height:430px;display:flex;align-items:center;justify-content:center;overflow:hidden;background:#171923;color:white;padding:28px 0}
+#tpd-cinema *{box-sizing:border-box}
+#tpd-cinema .tpd-back{position:absolute;inset:-38px;opacity:0;background-size:cover;background-position:center center;filter:blur(20px) brightness(.53) saturate(1.14);transform:scale(1.08);transition:opacity .85s;z-index:-2}
+#tpd-cinema .tpd-back.active{opacity:1}
+#tpd-cinema:before{content:'';position:absolute;inset:0;background:linear-gradient(90deg,rgba(8,11,20,.75),rgba(29,20,29,.12) 48%,rgba(10,10,16,.63)),linear-gradient(0deg,rgba(5,7,13,.64),transparent 45%);z-index:-1}
+#tpd-cinema .tpd-stage{position:relative;width:min(1160px,92%);height:352px;border:1px solid rgba(255,255,255,.34);border-radius:18px;box-shadow:0 22px 65px rgba(0,0,0,.54),0 0 0 6px rgba(255,255,255,.045);overflow:hidden;background:#191921}
+#tpd-cinema .tpd-slide{position:absolute;inset:0;opacity:0;pointer-events:none;transition:opacity .85s ease;z-index:0}
+#tpd-cinema .tpd-slide.active{opacity:1;pointer-events:auto;z-index:1}
+#tpd-cinema .tpd-photo{position:absolute;inset:0 0 0 36%;width:64%;height:100%;object-fit:cover;object-position:center center;filter:brightness(1.12) contrast(1.02) saturate(1.07)}
+#tpd-cinema .tpd-slide:after{content:'';position:absolute;inset:0;z-index:1;background:linear-gradient(90deg,#12141efb 0%,#12141ef2 27%,rgba(18,20,30,.72) 41%,rgba(18,20,30,.10) 57%,transparent 79%);pointer-events:none}
+#tpd-cinema .tpd-copy{position:relative;z-index:2;display:flex;flex-direction:column;justify-content:center;align-items:flex-start;width:49%;height:100%;padding:35px clamp(18px,3.5vw,42px)}
+#tpd-cinema .tpd-kicker{font-weight:850;letter-spacing:1.6px;font-size:11px;color:#ffc28b;text-transform:uppercase}
+#tpd-cinema .tpd-heading{color:#fff;font-weight:950;font-size:clamp(28px,4.1vw,49px);line-height:1.04;letter-spacing:-1.3px;margin:14px 0 12px;max-width:440px}
+#tpd-cinema .tpd-paragraph{font-size:clamp(12px,1.38vw,15px);line-height:1.6;color:#e9e5e9;margin:0;max-width:380px}
+#tpd-cinema .tpd-cta{display:inline-flex;align-items:center;justify-content:center;gap:8px;text-decoration:none;cursor:pointer;font-weight:850;font-size:12px;background:#ffae5f;color:#201622;border:0;border-radius:9px;padding:12px 16px;margin-top:18px;box-shadow:0 8px 22px #0006;transition:background .2s,transform .2s}
+#tpd-cinema .tpd-cta:hover{background:#ffd092;transform:translateY(-1px)}
+#tpd-cinema .tpd-controls{position:absolute;bottom:13px;right:16px;display:flex;gap:9px;align-items:center;z-index:4}
+#tpd-cinema .tpd-arrow{display:grid;place-items:center;width:30px;height:30px;border:1px solid #ffffff7b;border-radius:50%;background:#151821aa;color:white;font-size:21px;cursor:pointer}
+#tpd-cinema .tpd-indicators{display:flex;gap:6px;align-items:center}
+#tpd-cinema .tpd-indicator{width:17px;height:5px;padding:0;border:0;border-radius:20px;background:#ffffff88;cursor:pointer;transition:width .3s,background .3s}
+#tpd-cinema .tpd-indicator.active{width:34px;background:#ffaf61}
+#tpd-cinema .tpd-track{position:absolute;bottom:0;left:0;width:100%;height:3px;background:#ffffff26;z-index:4}
+#tpd-cinema .tpd-track-fill{height:100%;width:0;background:#ffc074}
+#tpd-cinema .tpd-pause{position:absolute;bottom:13px;left:16px;z-index:5;background:#151821ad;border:1px solid #ffffff5d;border-radius:8px;color:white;padding:5px 9px;font-size:12px;cursor:pointer}
+@media(max-width:640px){#tpd-cinema{min-height:370px;padding:17px 0}#tpd-cinema .tpd-stage{width:95%;height:335px}#tpd-cinema .tpd-photo{left:26%;width:74%;opacity:.87;object-position:50% center}#tpd-cinema .tpd-slide:after{background:linear-gradient(90deg,#12141efd 0%,#12141feb 38%,#12141e90 60%,transparent 100%)}#tpd-cinema .tpd-copy{width:75%;padding:20px 13px}#tpd-cinema .tpd-heading{font-size:clamp(25px,6.1vw,35px);letter-spacing:-.6px}#tpd-cinema .tpd-paragraph{font-size:11.5px}#tpd-cinema .tpd-cta{padding:10px 11px;font-size:10px}#tpd-cinema .tpd-controls{right:8px;bottom:10px;gap:5px}#tpd-cinema .tpd-arrow{width:26px;height:26px}}
+@media(prefers-reduced-motion:reduce){#tpd-cinema .tpd-slide,#tpd-cinema .tpd-back{transition:none}}
+
+</style>
 </head>
 <body class="bg-zinc-950 text-zinc-100 font-sans antialiased selection:bg-amber-500 selection:text-black">
 
@@ -187,8 +218,34 @@
         </nav>
     </header>
 
+    
+<!-- BEGIN: Cinematic Showcase V6 (full bleed above Welcome / hero) -->
+<section id="tpd-cinema" aria-label="Mobi and Torik latest film and support showcase">
+  <div class="tpd-back active" data-bg="0" style="background-image:url('assets/banner-action.jpg')"></div>
+  <div class="tpd-back" data-bg="1" style="background-image:url('assets/banner-behind-scenes.jpg')"></div>
+  <div class="tpd-back" data-bg="2" style="background-image:url('assets/banner-behind-scenes.jpg')"></div>
+  <div class="tpd-stage" aria-roledescription="carousel" aria-label="Latest film and support options">
+    <article class="tpd-slide active" data-idx="0" aria-hidden="false">
+      <img class="tpd-photo" src="assets/banner-action.jpg" alt="Mobi and Torik in a lively basketball film scene" fetchpriority="high">
+      <div class="tpd-copy"><span class="tpd-kicker" data-banner-text="filmKicker">LATEST CHAOS · NOW SHOWING</span><h2 class="tpd-heading" data-banner-text="filmTitle">ONE JOB.<br>ENDLESS CHAOS.</h2><p class="tpd-paragraph" data-banner-text="filmDesc">Mobi Had ONE Job... AGAIN! 🏀🤣 Catch the latest Mobi &amp; Torik short film.</p><a class="tpd-cta" href="https://www.youtube.com/shorts/u6Uh05DvSRE" target="_blank" rel="noopener noreferrer" data-banner-text="filmButton">▶ WATCH THE LATEST FILM</a></div>
+    </article>
+    <article class="tpd-slide" data-idx="1" aria-hidden="true">
+      <img class="tpd-photo" src="assets/banner-behind-scenes.jpg" alt="Mobi and Torik working together behind the scenes" loading="lazy">
+      <div class="tpd-copy"><span class="tpd-kicker" data-banner-text="coffeeKicker">BEHIND THE LAUGHTER</span><h2 class="tpd-heading" data-banner-text="coffeeTitle">EVERY FILM<br>TAKES HEART.</h2><p class="tpd-paragraph" data-banner-text="coffeeDesc">Every Mobi &amp; Torik film takes time, creativity, and resources to produce. Your support makes a difference.</p><a class="tpd-cta" href="https://buymeacoffee.com/10thpuppetdrive" target="_blank" rel="noopener noreferrer" data-banner-text="coffeeButton">☕ BUY ME A COFFEE</a></div>
+    </article>
+    <article class="tpd-slide" data-idx="2" aria-hidden="true">
+      <img class="tpd-photo" src="assets/banner-behind-scenes.jpg" alt="Mobi and Torik on their creative film set" loading="lazy" style="object-position:60% center">
+      <div class="tpd-copy"><span class="tpd-kicker" data-banner-text="paypalKicker">HELP US GROW THE CHAOS</span><h2 class="tpd-heading" data-banner-text="paypalTitle">SMALL SUPPORT.<br>BIG SMILES.</h2><p class="tpd-paragraph" data-banner-text="paypalDesc">With your support, I hope to improve production quality and bring even better Mobi &amp; Torik adventures to life.</p><a class="tpd-cta" href="https://www.paypal.com/ncp/payment/R5QE4YWH7LQXE" target="_blank" rel="noopener noreferrer" data-banner-text="paypalButton">♡ SUPPORT WITH PAYPAL</a></div>
+    </article>
+    <div class="tpd-controls"><button class="tpd-arrow" type="button" data-banner-prev aria-label="Previous slide">‹</button><div class="tpd-indicators" role="group" aria-label="Choose a slide"><button type="button" class="tpd-indicator active" data-banner-go="0" aria-label="Latest film"></button><button type="button" class="tpd-indicator" data-banner-go="1" aria-label="Buy Me a Coffee"></button><button type="button" class="tpd-indicator" data-banner-go="2" aria-label="PayPal"></button></div><button class="tpd-arrow" type="button" data-banner-next aria-label="Next slide">›</button></div>
+    <button class="tpd-pause" type="button" data-banner-pause aria-pressed="false" aria-label="Pause automatic slideshow">Ⅱ</button>
+    <div class="tpd-track"><div class="tpd-track-fill"></div></div>
+  </div>
+</section>
+<!-- END: Cinematic Showcase V6 -->
+
     <!-- Hero Section -->
-    <section id="hero" class="relative pt-28 pb-12 md:pt-36 md:pb-16 overflow-hidden flex flex-col items-center justify-center">
+    <section id="hero" class="relative pt-12 pb-12 md:pt-16 md:pb-16 overflow-hidden flex flex-col items-center justify-center">
         <!-- Background Glow -->
         <div class="absolute top-1/4 left-1/2 -translate-x-1/2 -translate-y-1/2 w-96 h-96 bg-amber-500/10 rounded-full blur-[120px] pointer-events-none"></div>
 
@@ -365,25 +422,55 @@
             </div>
             <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
                 
-                <!-- Video Item: Episode 11 -->
-                <div class="bg-zinc-900 rounded-3xl overflow-hidden border border-zinc-800 box-glow transition duration-300 group flex flex-col" data-film-format="widescreen">
+                <!-- Video Item: Episode 12 -->
+                <div class="bg-zinc-900 rounded-3xl overflow-hidden border border-zinc-800 box-glow transition duration-300 group flex flex-col" data-film-format="shorts">
                     <div class="relative aspect-[9/16] bg-zinc-950 overflow-hidden flex items-center justify-center">
-                        <img src="https://img.youtube.com/vi/0eGWxoCnSSk/hqdefault.jpg" alt="Mobi & Torik — Latest Widescreen Film" class="episode-still w-full h-full object-contain" onerror="this.src='https://placehold.co/480x854/131c2e/f59e0b?text=10th+Puppet+Drive'">
+                        <img src="https://img.youtube.com/vi/u6Uh05DvSRE/hqdefault.jpg" alt="Mobi & Torik — Latest Short" class="episode-still w-full h-full object-cover" onerror="this.src='https://placehold.co/480x854/131c2e/f59e0b?text=10th+Puppet+Drive'">
                         <div class="absolute inset-0 bg-black/40 group-hover:bg-black/20 transition duration-300 flex items-center justify-center">
-                            <button type="button" data-video="0eGWxoCnSSk" aria-label="Play film on this page" class="w-16 h-16 rounded-full bg-gradient-to-r from-amber-500 to-rose-500 flex items-center justify-center text-black text-xl shadow-lg transform scale-90 group-hover:scale-110 transition duration-300">
+                            <button type="button" data-video="u6Uh05DvSRE" aria-label="Play film on this page" class="w-16 h-16 rounded-full bg-gradient-to-r from-amber-500 to-rose-500 flex items-center justify-center text-black text-xl shadow-lg transform scale-90 group-hover:scale-110 transition duration-300">
                                 <i class="fa-solid fa-play ml-1"></i>
                             </button>
                         </div>
                         <!-- Episode number and latest-release label; visual change only -->
                         <div class="absolute top-4 left-4 flex flex-wrap items-center gap-2 z-10">
-                            <span class="px-3 py-1 rounded-full bg-black/75 backdrop-blur-md text-xs font-semibold text-amber-400 border border-amber-500/30">#11</span>
+                            <span class="px-3 py-1 rounded-full bg-black/75 backdrop-blur-md text-xs font-semibold text-amber-400 border border-amber-500/30">#12</span>
                             <span class="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-full border border-amber-300/70 shadow-[0_0_20px_rgba(255,116,66,0.40)] font-fun text-sm font-bold tracking-wide whitespace-nowrap text-white" style="background:linear-gradient(90deg,#c96a06 0%,#e15b28 48%,#d52e67 100%);text-shadow:0 1px 3px rgba(47,17,25,.65)"><span id="tpd-latest-label">LATEST</span><span aria-hidden="true">🎬</span></span>
                         </div>
                     </div>
                     <div class="p-6 flex flex-col flex-grow justify-between">
                         <div>
-                            <h3 id="tpd-latest-film-title" class="font-fun text-xl font-bold mb-2">Mobi's Happy Dunk… With a Twist! 🏀😄 | Mobi &amp; Torik #puppetcomedy</h3>
-                            <p id="tpd-latest-film-description" class="text-zinc-400 text-sm mb-4">
+                            <h3 id="tpd-newest-film-title" class="font-fun text-xl font-bold mb-2">Mobi Had ONE Job... AGAIN! 🏀🤣 | Mobi &amp; Torik #shorts</h3>
+                            <p id="tpd-newest-film-description" class="text-zinc-400 text-sm mb-4">
+                                One simple job, and Mobi turns it into chaos again!
+                            </p>
+                        </div>
+                        <div class="pt-4 border-t border-zinc-800 flex items-center justify-between">
+                            <span class="text-xs text-zinc-500 font-medium">YouTube Short</span>
+                            <a href="https://www.youtube.com/shorts/u6Uh05DvSRE" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1.5 text-xs font-bold text-amber-400 hover:text-amber-300 transition">
+                                Watch Now <i class="fa-solid fa-arrow-up-right-from-square text-[10px]"></i>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Video Item: Episode 11 -->
+                <div class="bg-zinc-900 rounded-3xl overflow-hidden border border-zinc-800 box-glow transition duration-300 group flex flex-col" data-film-format="widescreen">
+                    <div class="relative aspect-[9/16] bg-zinc-950 overflow-hidden flex items-center justify-center">
+                        <img src="https://img.youtube.com/vi/0eGWxoCnSSk/hqdefault.jpg" alt="Mobi & Torik — Widescreen Film" class="episode-still w-full h-full object-contain" onerror="this.src='https://placehold.co/480x854/131c2e/f59e0b?text=10th+Puppet+Drive'">
+                        <div class="absolute inset-0 bg-black/40 group-hover:bg-black/20 transition duration-300 flex items-center justify-center">
+                            <button type="button" data-video="0eGWxoCnSSk" aria-label="Play film on this page" class="w-16 h-16 rounded-full bg-gradient-to-r from-amber-500 to-rose-500 flex items-center justify-center text-black text-xl shadow-lg transform scale-90 group-hover:scale-110 transition duration-300">
+                                <i class="fa-solid fa-play ml-1"></i>
+                            </button>
+                        </div>
+                        <!-- Episode number -->
+                        <div class="absolute top-4 left-4 flex flex-wrap items-center gap-2 z-10">
+                            <span class="px-3 py-1 rounded-full bg-black/75 backdrop-blur-md text-xs font-semibold text-amber-400 border border-amber-500/30">#11</span>
+                        </div>
+                    </div>
+                    <div class="p-6 flex flex-col flex-grow justify-between">
+                        <div>
+                            <h3 id="tpd-episode11-title" class="font-fun text-xl font-bold mb-2">Mobi's Happy Dunk… With a Twist! 🏀😄 | Mobi &amp; Torik #puppetcomedy</h3>
+                            <p id="tpd-episode11-description" class="text-zinc-400 text-sm mb-4">
                                 Watch the latest Mobi &amp; Torik widescreen film on YouTube!
                             </p>
                         </div>
@@ -835,7 +922,7 @@
   });
 })();
 </script>
-    <script src="/assets/lang-pt-br.js?v=20261125-6lang-episode11-fix" defer></script>
+    <script src="/assets/lang-pt-br.js?v=20261129-episode12-6lang" defer></script>
     <script>
 /* Character artwork and compact labels: synchronized with the existing language add-on. */
 (() => {
@@ -929,8 +1016,8 @@
     ja: ["モビの楽しいダンク…まさかの展開！ 🏀😄 | Mobi & Torik #puppetcomedy", "モビとトリクの最新ワイドスクリーン作品をYouTubeでご覧ください！"]
   };
   function update() {
-    const title = document.getElementById('tpd-latest-film-title');
-    const description = document.getElementById('tpd-latest-film-description');
+    const title = document.getElementById('tpd-episode11-title');
+    const description = document.getElementById('tpd-episode11-description');
     if (!title || !description) return;
     const lang = document.documentElement.lang;
     const values = copy[lang] || copy[lang.split('-')[0]] || copy.en;
@@ -946,6 +1033,52 @@
     update();
     new MutationObserver(update).observe(document.documentElement, {attributes: true, attributeFilter: ['lang']});
   }, {once: true});
+})();
+</script>
+
+<!-- Episode 12: localized newest Shorts card; six-language baseline retained -->
+<script>
+(() => {
+  'use strict';
+  const translations = {
+    en: ["Mobi Had ONE Job... AGAIN! 🏀🤣 | Mobi & Torik #shorts", "One simple job, and Mobi turns it into chaos again!"],
+    'pt-BR': ["Mobi tinha UMA tarefa... DE NOVO! 🏀🤣 | Mobi & Torik #shorts", "Uma tarefa simples... e o Mobi transforma tudo em confusão de novo!"],
+    es: ["¡Mobi tenía UNA sola tarea... OTRA VEZ! 🏀🤣 | Mobi & Torik #shorts", "Una sola tarea... ¡y Mobi vuelve a convertirlo todo en un caos!"],
+    fr: ["Mobi avait UNE seule mission... ENCORE ! 🏀🤣 | Mobi & Torik #shorts", "Une seule mission... et Mobi réussit encore à tout transformer en chaos !"],
+    ko: ["모비에게 주어진 임무는 딱 하나였는데... 또?! 🏀🤣 | Mobi & Torik #shorts", "간단한 임무 하나였는데... 모비가 또 모든 걸 엉망진창으로 만들었어요!"],
+    ja: ["モビの仕事はたった一つだったのに…またやっちゃった！🏀🤣 | Mobi & Torik #shorts", "たった一つの簡単な仕事なのに…モビがまた大騒動を巻き起こした！"]
+  };
+  function refresh() {
+    const lang = document.documentElement.lang;
+    const values = translations[lang] || translations[lang.split('-')[0]] || translations.en;
+    const title = document.getElementById('tpd-newest-film-title');
+    const description = document.getElementById('tpd-newest-film-description');
+    if (title) title.textContent = values[0];
+    if (description) description.textContent = values[1];
+  }
+  document.addEventListener('DOMContentLoaded', () => {
+    refresh();
+    new MutationObserver(refresh).observe(document.documentElement, {attributes:true,attributeFilter:['lang']});
+  }, {once:true});
+})();
+</script>
+
+<script>
+/* 10th Puppet Drive Cinematic V6 — isolated autoplay + six language synchronization */
+(()=>{'use strict';
+const root=document.getElementById('tpd-cinema');if(!root)return;
+const slides=[...root.querySelectorAll('.tpd-slide')],backs=[...root.querySelectorAll('.tpd-back')],dots=[...root.querySelectorAll('[data-banner-go]')],fill=root.querySelector('.tpd-track-fill'),pauseBtn=root.querySelector('[data-banner-pause]');
+const copy={"en": {"filmKicker": "LATEST CHAOS · NOW SHOWING", "filmTitle": "ONE JOB.<br>ENDLESS CHAOS.", "filmDesc": "Mobi Had ONE Job... AGAIN! 🏀🤣 Catch the latest Mobi & Torik short film.", "filmButton": "▶ WATCH THE LATEST FILM", "coffeeKicker": "BEHIND THE LAUGHTER", "coffeeTitle": "EVERY FILM<br>TAKES HEART.", "coffeeDesc": "Every Mobi & Torik film takes time, creativity, and resources to produce. Your support makes a difference.", "coffeeButton": "☕ BUY ME A COFFEE", "paypalKicker": "HELP US GROW THE CHAOS", "paypalTitle": "SMALL SUPPORT.<br>BIG SMILES.", "paypalDesc": "With your support, I hope to improve production quality and bring even better Mobi & Torik adventures to life.", "paypalButton": "♡ SUPPORT WITH PAYPAL"}, "pt-BR": {"filmKicker": "ÚLTIMA AVENTURA · ASSISTA AGORA", "filmTitle": "UMA TAREFA.<br>CAOS SEM FIM.", "filmDesc": "Mobi Had ONE Job... AGAIN! 🏀🤣 Assista ao curta mais recente de Mobi & Torik.", "filmButton": "▶ ASSISTA AO FILME", "coffeeKicker": "POR TRÁS DAS RISADAS", "coffeeTitle": "CADA FILME<br>É FEITO COM CARINHO.", "coffeeDesc": "Cada filme de Mobi & Torik exige tempo, criatividade e recursos. Seu apoio faz a diferença.", "coffeeButton": "☕ APOIE NO BUY ME A COFFEE", "paypalKicker": "AJUDE O CAOS A CRESCER", "paypalTitle": "PEQUENO APOIO.<br>GRANDES SORRISOS.", "paypalDesc": "Com seu apoio, espero melhorar a qualidade das produções e criar aventuras ainda melhores de Mobi & Torik.", "paypalButton": "♡ APOIE VIA PAYPAL"}, "es": {"filmKicker": "ÚLTIMA AVENTURA · YA DISPONIBLE", "filmTitle": "UNA TAREA.<br>CAOS SIN FIN.", "filmDesc": "Mobi Had ONE Job... AGAIN! 🏀🤣 ¡Descubre el cortometraje más reciente de Mobi y Torik!", "filmButton": "▶ VER EL ÚLTIMO VIDEO", "coffeeKicker": "DETRÁS DE LAS RISAS", "coffeeTitle": "CADA CORTO<br>LLEVA DEDICACIÓN.", "coffeeDesc": "Cada película de Mobi y Torik requiere tiempo, creatividad y recursos. Tu apoyo marca la diferencia.", "coffeeButton": "☕ APOYAR EN BUY ME A COFFEE", "paypalKicker": "AYÚDANOS A CRECER", "paypalTitle": "PEQUEÑO APOYO.<br>GRANDES SONRISAS.", "paypalDesc": "Con tu apoyo, espero mejorar la calidad de producción y dar vida a nuevas aventuras de Mobi y Torik.", "paypalButton": "♡ APOYAR CON PAYPAL"}, "fr": {"filmKicker": "DERNIÈRE AVENTURE · À VOIR", "filmTitle": "UNE MISSION.<br>UN CHAOS TOTAL.", "filmDesc": "Mobi Had ONE Job... AGAIN! 🏀🤣 Découvrez le dernier court métrage de Mobi et Torik.", "filmButton": "▶ VOIR LE DERNIER FILM", "coffeeKicker": "DERRIÈRE LES RIRES", "coffeeTitle": "CHAQUE FILM<br>DEMANDE DU CŒUR.", "coffeeDesc": "Chaque film de Mobi et Torik demande du temps, de la créativité et des ressources. Votre soutien compte.", "coffeeButton": "☕ SOUTENIR SUR BUY ME A COFFEE", "paypalKicker": "AIDEZ-NOUS À GRANDIR", "paypalTitle": "PETIT SOUTIEN.<br>GRANDS SOURIRES.", "paypalDesc": "Grâce à votre soutien, j’espère améliorer la qualité de production et créer de nouvelles aventures de Mobi et Torik.", "paypalButton": "♡ SOUTENIR VIA PAYPAL"}, "ko": {"filmKicker": "최신 작품 · 지금 감상하세요", "filmTitle": "단 하나의 임무.<br>끝없는 소동.", "filmDesc": "Mobi Had ONE Job... AGAIN! 🏀🤣 모비와 토릭의 최신 단편을 만나보세요.", "filmButton": "▶ 최신 작품 보기", "coffeeKicker": "웃음 뒤의 노력", "coffeeTitle": "모든 작품에는<br>정성이 담겨 있어요.", "coffeeDesc": "모비와 토릭의 모든 작품에는 시간과 창의력, 제작 비용이 들어갑니다. 여러분의 응원은 큰 힘이 됩니다.", "coffeeButton": "☕ BUY ME A COFFEE 후원", "paypalKicker": "더 큰 소동을 함께", "paypalTitle": "작은 후원.<br>큰 웃음.", "paypalDesc": "여러분의 후원으로 제작 품질을 높이고 모비와 토릭의 더 멋진 모험을 선보이고 싶습니다.", "paypalButton": "♡ PAYPAL로 후원"}, "ja": {"filmKicker": "最新作 · 公開中", "filmTitle": "たった一つの仕事。<br>終わらない大騒動。", "filmDesc": "Mobi Had ONE Job... AGAIN! 🏀🤣 モビとトリクの最新ショートフィルムをご覧ください。", "filmButton": "▶ 最新作を見る", "coffeeKicker": "笑いの舞台裏", "coffeeTitle": "一本一本に<br>想いを込めて。", "coffeeDesc": "モビとトリクの作品には時間、創造力、制作費が必要です。皆さまの応援が大きな力になります。", "coffeeButton": "☕ BUY ME A COFFEEで応援", "paypalKicker": "さらなる冒険のために", "paypalTitle": "小さな応援。<br>大きな笑顔。", "paypalDesc": "皆さまのご支援で制作の質を高め、モビとトリクのより楽しい冒険を届けたいと思っています。", "paypalButton": "♡ PAYPALで応援"}};
+let active=0,elapsed=0,last=0,hover=false,focus=false,manualPause=false;
+const duration=7000,reduced=window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+function localize(){let lang=document.documentElement.lang||'en';if(lang.toLowerCase()==='pt-br'||lang.toLowerCase()==='pt')lang='pt-BR';else lang=lang.split('-')[0].toLowerCase();const dict=copy[lang]||copy.en;root.querySelectorAll('[data-banner-text]').forEach(el=>{const key=el.dataset.bannerText;if(dict[key])el.innerHTML=dict[key]});}
+function show(n){active=(n+slides.length)%slides.length;elapsed=0;slides.forEach((s,i)=>{const on=i===active;s.classList.toggle('active',on);s.setAttribute('aria-hidden',String(!on));s.querySelectorAll('a,button').forEach(el=>{el.tabIndex=on?0:-1})});backs.forEach((s,i)=>s.classList.toggle('active',i===active));dots.forEach((s,i)=>{s.classList.toggle('active',i===active);s.setAttribute('aria-pressed',String(i===active))});fill.style.width='0%'}
+root.querySelector('[data-banner-prev]').addEventListener('click',()=>show(active-1));root.querySelector('[data-banner-next]').addEventListener('click',()=>show(active+1));dots.forEach((d,i)=>d.addEventListener('click',()=>show(i)));
+root.addEventListener('mouseenter',()=>hover=true);root.addEventListener('mouseleave',()=>hover=false);root.addEventListener('focusin',()=>focus=true);root.addEventListener('focusout',e=>{if(!root.contains(e.relatedTarget))focus=false});
+pauseBtn.addEventListener('click',()=>{manualPause=!manualPause;pauseBtn.setAttribute('aria-pressed',String(manualPause));pauseBtn.textContent=manualPause?'▶':'Ⅱ';pauseBtn.setAttribute('aria-label',manualPause?'Resume automatic slideshow':'Pause automatic slideshow')});
+new MutationObserver(localize).observe(document.documentElement,{attributes:true,attributeFilter:['lang']});
+function tick(now){if(!last)last=now;const diff=Math.min(now-last,100);last=now;if(!manualPause&&!hover&&!focus&&!document.hidden&&!reduced){elapsed+=diff;if(elapsed>=duration)show(active+1);else fill.style.width=(100*elapsed/duration).toFixed(2)+'%'}requestAnimationFrame(tick)}
+show(0);localize();if(!reduced)requestAnimationFrame(tick);
 })();
 </script>
 </body>
