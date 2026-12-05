@@ -130,6 +130,28 @@
     </script>
 <style>
 
+
+/* V13: Approved Born to Ride hero — extend LEFT copy shade toward the right,
+   without changing the support banners, character cards or site controls. */
+@media (min-width:641px){
+ #tpd-cinema .tpd-slide[data-idx="0"]:after{
+   background:linear-gradient(90deg,
+     #12141e 0%,
+     rgba(18,20,30,.99) 30%,
+     rgba(18,20,30,.95) 40%,
+     rgba(18,20,30,.82) 48%,
+     rgba(18,20,30,.38) 60%,
+     rgba(18,20,30,.08) 72%,
+     transparent 83%);
+ }
+ #tpd-cinema .tpd-slide[data-idx="0"] .tpd-copy{width:54%;}
+}
+@media (max-width:640px){
+ #tpd-cinema .tpd-slide[data-idx="0"]:after{
+   background:linear-gradient(90deg,#12141efd 0%,#12141ef5 40%,rgba(18,20,30,.84) 56%,rgba(18,20,30,.14) 86%,transparent 100%);
+ }
+}
+
 /* 10th Puppet Drive Cinematic Banner V6 — isolated styles */
 #tpd-cinema{margin-top:80px;--tpd-gold:#ffb669;position:relative;isolation:isolate;width:100%;min-height:430px;display:flex;align-items:center;justify-content:center;overflow:hidden;background:#171923;color:white;padding:28px 0}
 #tpd-cinema *{box-sizing:border-box}
@@ -239,26 +261,26 @@
     
 <!-- BEGIN: Cinematic Showcase V6 (full bleed above Welcome / hero) -->
 <section id="tpd-cinema" aria-label="Mobi and Torik latest film and support showcase">
-  <div class="tpd-back active" data-bg="0" style="background-image:url('assets/banner-action.jpg')"></div>
-  <div class="tpd-back" data-bg="1" style="background-image:url('assets/banner-behind-scenes.jpg')"></div>
-  <div class="tpd-back" data-bg="2" style="background-image:url('assets/banner-behind-scenes.jpg')"></div>
+  <div class="tpd-back active" data-bg="0" style="background-image:url('assets/banner-action.jpg?v=20261206-born-to-ride')"></div>
+  <div class="tpd-back" data-bg="1" style="background-image:url('assets/banner-one-job.jpg?v=20261206-v15')"></div>
+  <div class="tpd-back" data-bg="2" style="background-image:url('assets/banner-paypal-support.jpg?v=20261206-v17')"></div>
   <div class="tpd-stage" aria-roledescription="carousel" aria-label="Latest film and support options">
     <article class="tpd-slide active" data-idx="0" aria-hidden="false">
-      <a class="tpd-slide-link" href="https://www.youtube.com/shorts/u6Uh05DvSRE" target="_blank" rel="noopener noreferrer" aria-label="Watch the latest Mobi and Torik short film"></a>
-      <img class="tpd-photo" src="assets/banner-action.jpg" alt="Mobi and Torik in a lively basketball film scene" fetchpriority="high">
-      <div class="tpd-copy"><span class="tpd-kicker" data-banner-text="filmKicker">LATEST CHAOS · NOW SHOWING</span><h2 class="tpd-heading" data-banner-text="filmTitle">ONE JOB.<br>ENDLESS CHAOS.</h2><p class="tpd-paragraph" data-banner-text="filmDesc">Mobi Had ONE Job... AGAIN! 🏀🤣 Catch the latest Mobi &amp; Torik short film.</p><a class="tpd-cta" href="https://www.youtube.com/shorts/u6Uh05DvSRE" target="_blank" rel="noopener noreferrer"><i class="fa-brands fa-youtube tpd-brandmark" aria-hidden="true"></i><span class="tpd-cta-label" data-banner-text="filmButton">WATCH & SUBSCRIBE</span><i class="fa-solid fa-arrow-up-right-from-square tpd-cta-out" aria-hidden="true"></i></a></div>
+      <a class="tpd-slide-link" href="https://www.youtube.com/watch?v=F8cZBhnuJCU" target="_blank" rel="noopener noreferrer" aria-label="Watch the latest Mobi and Torik widescreen film"></a>
+      <img class="tpd-photo" src="assets/banner-action.jpg?v=20261206-born-to-ride" alt="Mobi and Torik riding a motorcycle with sidecar through their living room" fetchpriority="high">
+      <div class="tpd-copy"><span class="tpd-kicker" data-banner-text="filmKicker">NEW WIDESCREEN FILM · NOW SHOWING</span><h2 class="tpd-heading" data-banner-text="filmTitle">BORN TO RIDE.<br>WRONG TURN.</h2><p class="tpd-paragraph" data-banner-text="filmDesc">Torik takes the handlebars, Mobi takes the sidecar, and the living room becomes their highway.</p><a class="tpd-cta" href="https://www.youtube.com/watch?v=F8cZBhnuJCU" target="_blank" rel="noopener noreferrer"><i class="fa-brands fa-youtube tpd-brandmark" aria-hidden="true"></i><span class="tpd-cta-label" data-banner-text="filmButton">WATCH THE NEW FILM</span><i class="fa-solid fa-arrow-up-right-from-square tpd-cta-out" aria-hidden="true"></i></a></div>
     </article>
     <article class="tpd-slide" data-idx="1" aria-hidden="true">
-      <a class="tpd-slide-link" href="https://buymeacoffee.com/10thpuppetdrive" target="_blank" rel="noopener noreferrer" aria-label="Support Mobi and Torik on Buy Me a Coffee"></a>
-      <img class="tpd-photo" src="assets/banner-behind-scenes.jpg" alt="Mobi and Torik working together behind the scenes" loading="lazy">
-      <div class="tpd-copy"><span class="tpd-kicker" data-banner-text="coffeeKicker">BEHIND THE LAUGHTER</span><h2 class="tpd-heading" data-banner-text="coffeeTitle">EVERY FILM<br>TAKES HEART.</h2><p class="tpd-paragraph" data-banner-text="coffeeDesc">Every Mobi &amp; Torik film takes time, creativity, and resources to produce. Your support makes a difference.</p><a class="tpd-cta" href="https://buymeacoffee.com/10thpuppetdrive" target="_blank" rel="noopener noreferrer"><span class="tpd-brandmark tpd-bmc-logo"><img src="https://cdn.buymeacoffee.com/buttons/bmc-new-btn-logo.svg" alt="" aria-hidden="true" onerror="this.hidden=true;this.nextElementSibling.hidden=false"><span hidden aria-hidden="true">☕</span></span><span class="tpd-cta-label" data-banner-text="coffeeButton">SUPPORT US ON BUY ME A COFFEE</span><i class="fa-solid fa-arrow-up-right-from-square tpd-cta-out" aria-hidden="true"></i></a></div>
+      <a class="tpd-slide-link" href="https://www.youtube.com/shorts/u6Uh05DvSRE" target="_blank" rel="noopener noreferrer" aria-label="Watch Mobi Had One Job Again"></a>
+      <img class="tpd-photo" src="assets/banner-one-job.jpg?v=20261206-v15" alt="Mobi and Torik laughing with a basketball in a colorful film set scene" loading="lazy">
+      <div class="tpd-copy"><span class="tpd-kicker" data-banner-text="coffeeKicker">MORE LAUGHS · MORE CHAOS</span><h2 class="tpd-heading" data-banner-text="coffeeTitle">ONE JOB.<br>ENDLESS CHAOS.</h2><p class="tpd-paragraph" data-banner-text="coffeeDesc">Mobi had ONE job... AGAIN! 🏀🤣 More basketball chaos with your favorite duo.</p><a class="tpd-cta" href="https://www.youtube.com/shorts/u6Uh05DvSRE" target="_blank" rel="noopener noreferrer"><i class="fa-brands fa-youtube tpd-brandmark" aria-hidden="true"></i><span class="tpd-cta-label" data-banner-text="coffeeButton">WATCH & SUBSCRIBE</span><i class="fa-solid fa-arrow-up-right-from-square tpd-cta-out" aria-hidden="true"></i></a></div>
     </article>
     <article class="tpd-slide" data-idx="2" aria-hidden="true">
       <a class="tpd-slide-link" href="https://www.paypal.com/ncp/payment/R5QE4YWH7LQXE" target="_blank" rel="noopener noreferrer" aria-label="Support Mobi and Torik with PayPal"></a>
-      <img class="tpd-photo" src="assets/banner-behind-scenes.jpg" alt="Mobi and Torik on their creative film set" loading="lazy" style="object-position:60% center">
+      <img class="tpd-photo" src="assets/banner-paypal-support.jpg?v=20261206-v17" alt="Mobi and Torik inviting viewers to support their films" loading="lazy" style="object-position:60% center">
       <div class="tpd-copy"><span class="tpd-kicker" data-banner-text="paypalKicker">HELP US GROW THE CHAOS</span><h2 class="tpd-heading" data-banner-text="paypalTitle">SMALL SUPPORT.<br>BIG SMILES.</h2><p class="tpd-paragraph" data-banner-text="paypalDesc">With your support, I hope to improve production quality and bring even better Mobi &amp; Torik adventures to life.</p><a class="tpd-cta" href="https://www.paypal.com/ncp/payment/R5QE4YWH7LQXE" target="_blank" rel="noopener noreferrer"><i class="fa-brands fa-paypal tpd-brandmark" aria-hidden="true"></i><span class="tpd-cta-label" data-banner-text="paypalButton">SUPPORT US WITH PAYPAL</span><i class="fa-solid fa-arrow-up-right-from-square tpd-cta-out" aria-hidden="true"></i></a></div>
     </article>
-    <div class="tpd-controls"><button class="tpd-arrow" type="button" data-banner-prev aria-label="Previous slide">‹</button><div class="tpd-indicators" role="group" aria-label="Choose a slide"><button type="button" class="tpd-indicator active" data-banner-go="0" aria-label="Latest film"></button><button type="button" class="tpd-indicator" data-banner-go="1" aria-label="Buy Me a Coffee"></button><button type="button" class="tpd-indicator" data-banner-go="2" aria-label="PayPal"></button></div><button class="tpd-arrow" type="button" data-banner-next aria-label="Next slide">›</button></div>
+    <div class="tpd-controls"><button class="tpd-arrow" type="button" data-banner-prev aria-label="Previous slide">‹</button><div class="tpd-indicators" role="group" aria-label="Choose a slide"><button type="button" class="tpd-indicator active" data-banner-go="0" aria-label="Latest film"></button><button type="button" class="tpd-indicator" data-banner-go="1" aria-label="Basketball comedy"></button><button type="button" class="tpd-indicator" data-banner-go="2" aria-label="PayPal"></button></div><button class="tpd-arrow" type="button" data-banner-next aria-label="Next slide">›</button></div>
     <button class="tpd-pause" type="button" data-banner-pause aria-pressed="false" aria-label="Pause automatic slideshow">Ⅱ</button>
     <div class="tpd-track"><div class="tpd-track-fill"></div></div>
   </div>
@@ -401,6 +423,37 @@
             </div>
             <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
                 
+
+<!-- Video Item: Episode 13 -->
+<div class="bg-zinc-900 rounded-3xl overflow-hidden border border-zinc-800 box-glow transition duration-300 group flex flex-col" data-film-format="widescreen">
+    <div class="relative aspect-video bg-zinc-950 overflow-hidden flex items-center justify-center">
+        <img src="https://img.youtube.com/vi/F8cZBhnuJCU/hqdefault.jpg" alt="BORN TO RIDE... WRONG TURN! — Mobi & Torik widescreen film" class="episode-still w-full h-full object-contain" onerror="this.src='https://placehold.co/480x854/131c2e/f59e0b?text=10th+Puppet+Drive'">
+        <div class="absolute inset-0 bg-black/40 group-hover:bg-black/20 transition duration-300 flex items-center justify-center">
+            <button type="button" data-video="F8cZBhnuJCU" aria-label="Play film on this page" class="w-16 h-16 rounded-full bg-gradient-to-r from-amber-500 to-rose-500 flex items-center justify-center text-black text-xl shadow-lg transform scale-90 group-hover:scale-110 transition duration-300">
+                <i class="fa-solid fa-play ml-1"></i>
+            </button>
+        </div>
+        <div class="absolute top-4 left-4 flex flex-wrap items-center gap-2 z-10">
+            <span class="px-3 py-1 rounded-full bg-black/75 backdrop-blur-md text-xs font-semibold text-amber-400 border border-amber-500/30">#13</span>
+            <span class="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-full border border-amber-300/70 shadow-[0_0_20px_rgba(255,116,66,0.40)] font-fun text-sm font-bold tracking-wide whitespace-nowrap text-white" style="background:linear-gradient(90deg,#c96a06 0%,#e15b28 48%,#d52e67 100%);text-shadow:0 1px 3px rgba(47,17,25,.65)"><span id="tpd-latest-label">LATEST</span><span aria-hidden="true">🎬</span></span>
+        </div>
+    </div>
+    <div class="p-6 flex flex-col flex-grow justify-between">
+        <div>
+            <h3 id="tpd-episode13-title" class="font-fun text-xl font-bold mb-2">BORN TO RIDE… WRONG TURN! 🏍️💥😂 | Mobi &amp; Torik #puppetcomedy</h3>
+            <p id="tpd-episode13-description" class="text-zinc-400 text-sm mb-4">
+                Torik has the handlebars. Mobi has the sidecar. And somehow, the living room becomes their highway!
+            </p>
+        </div>
+        <div class="pt-4 border-t border-zinc-800 flex items-center justify-between">
+            <span class="text-xs text-zinc-500 font-medium">Widescreen Film</span>
+            <a href="https://www.youtube.com/watch?v=F8cZBhnuJCU" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1.5 text-xs font-bold text-amber-400 hover:text-amber-300 transition">
+                Watch Now <i class="fa-solid fa-arrow-up-right-from-square text-[10px]"></i>
+            </a>
+        </div>
+    </div>
+</div>
+
                 <!-- Video Item: Episode 12 -->
                 <div class="bg-zinc-900 rounded-3xl overflow-hidden border border-zinc-800 box-glow transition duration-300 group flex flex-col" data-film-format="shorts">
                     <div class="relative aspect-[9/16] bg-zinc-950 overflow-hidden flex items-center justify-center">
@@ -410,10 +463,9 @@
                                 <i class="fa-solid fa-play ml-1"></i>
                             </button>
                         </div>
-                        <!-- Episode number and latest-release label; visual change only -->
+                        <!-- Episode number -->
                         <div class="absolute top-4 left-4 flex flex-wrap items-center gap-2 z-10">
                             <span class="px-3 py-1 rounded-full bg-black/75 backdrop-blur-md text-xs font-semibold text-amber-400 border border-amber-500/30">#12</span>
-                            <span class="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-full border border-amber-300/70 shadow-[0_0_20px_rgba(255,116,66,0.40)] font-fun text-sm font-bold tracking-wide whitespace-nowrap text-white" style="background:linear-gradient(90deg,#c96a06 0%,#e15b28 48%,#d52e67 100%);text-shadow:0 1px 3px rgba(47,17,25,.65)"><span id="tpd-latest-label">LATEST</span><span aria-hidden="true">🎬</span></span>
                         </div>
                     </div>
                     <div class="p-6 flex flex-col flex-grow justify-between">
@@ -1042,12 +1094,40 @@
 })();
 </script>
 
+
+<!-- Episode 13: localized new widescreen film card -->
+<script>
+(() => {
+  'use strict';
+  const translations = {
+    en: ["BORN TO RIDE… WRONG TURN! 🏍️💥😂 | Mobi & Torik #puppetcomedy", "Torik has the handlebars. Mobi has the sidecar. And somehow, the living room becomes their highway!"],
+    'pt-BR': ["NASCIDOS PARA PILOTAR… CURVA ERRADA! 🏍️💥😂 | Mobi & Torik #puppetcomedy", "Torik no guidão, Mobi no sidecar… e, de algum jeito, a sala virou a rodovia deles!"],
+    es: ["¡NACIDOS PARA RODAR… GIRO EQUIVOCADO! 🏍️💥😂 | Mobi & Torik #puppetcomedy", "Torik va al manillar, Mobi en el sidecar… ¡y de algún modo la sala se convierte en su autopista!"],
+    fr: ["NÉS POUR ROULER… MAUVAIS VIRAGE ! 🏍️💥😂 | Mobi & Torik #puppetcomedy", "Torik tient le guidon, Mobi est dans le side-car… et d’une manière ou d’une autre, le salon devient leur autoroute !"],
+    ko: ["달릴 운명이었지만… 방향은 틀렸어! 🏍️💥😂 | Mobi & Torik #puppetcomedy", "토릭은 핸들을 잡고, 모비는 사이드카에 탔어요… 그런데 어느새 거실이 둘만의 도로가 되어 버렸어요!"],
+    ja: ["走る運命…でも曲がる場所を間違えた！🏍️💥😂 | Mobi & Torik #puppetcomedy", "トリクがハンドルを握り、モビはサイドカーへ。気がつけば、リビングがふたりだけのハイウェイに！"]
+  };
+  function refresh() {
+    const lang = document.documentElement.lang;
+    const values = translations[lang] || translations[lang.split('-')[0]] || translations.en;
+    const title = document.getElementById('tpd-episode13-title');
+    const description = document.getElementById('tpd-episode13-description');
+    if (title) title.textContent = values[0];
+    if (description) description.textContent = values[1];
+  }
+  document.addEventListener('DOMContentLoaded', () => {
+    refresh();
+    new MutationObserver(refresh).observe(document.documentElement, {attributes:true,attributeFilter:['lang']});
+  }, {once:true});
+})();
+</script>
+
 <script>
 /* 10th Puppet Drive Cinematic V6 — isolated autoplay + six language synchronization */
 (()=>{'use strict';
 const root=document.getElementById('tpd-cinema');if(!root)return;
 const slides=[...root.querySelectorAll('.tpd-slide')],backs=[...root.querySelectorAll('.tpd-back')],dots=[...root.querySelectorAll('[data-banner-go]')],fill=root.querySelector('.tpd-track-fill'),pauseBtn=root.querySelector('[data-banner-pause]');
-const copy={"en": {"filmKicker": "LATEST CHAOS · NOW SHOWING", "filmTitle": "ONE JOB.<br>ENDLESS CHAOS.", "filmDesc": "Mobi Had ONE Job... AGAIN! 🏀🤣 Catch the latest Mobi & Torik short film.", "filmButton": "WATCH & SUBSCRIBE", "coffeeKicker": "BEHIND THE LAUGHTER", "coffeeTitle": "EVERY FILM<br>TAKES HEART.", "coffeeDesc": "Every Mobi & Torik film takes time, creativity, and resources to produce. Your support makes a difference.", "coffeeButton": "SUPPORT US ON BUY ME A COFFEE", "paypalKicker": "HELP US GROW THE CHAOS", "paypalTitle": "SMALL SUPPORT.<br>BIG SMILES.", "paypalDesc": "With your support, I hope to improve production quality and bring even better Mobi & Torik adventures to life.", "paypalButton": "SUPPORT US WITH PAYPAL"}, "pt-BR": {"filmKicker": "ÚLTIMA AVENTURA · ASSISTA AGORA", "filmTitle": "UMA TAREFA.<br>CAOS SEM FIM.", "filmDesc": "Mobi Had ONE Job... AGAIN! 🏀🤣 Assista ao curta mais recente de Mobi & Torik.", "filmButton": "ASSISTA E INSCREVA-SE", "coffeeKicker": "POR TRÁS DAS RISADAS", "coffeeTitle": "CADA FILME<br>É FEITO COM CARINHO.", "coffeeDesc": "Cada filme de Mobi & Torik exige tempo, criatividade e recursos. Seu apoio faz a diferença.", "coffeeButton": "APOIE NO BUY ME A COFFEE", "paypalKicker": "AJUDE O CAOS A CRESCER", "paypalTitle": "PEQUENO APOIO.<br>GRANDES SORRISOS.", "paypalDesc": "Com seu apoio, espero melhorar a qualidade das produções e criar aventuras ainda melhores de Mobi & Torik.", "paypalButton": "APOIE COM PAYPAL"}, "es": {"filmKicker": "ÚLTIMA AVENTURA · YA DISPONIBLE", "filmTitle": "UNA TAREA.<br>CAOS SIN FIN.", "filmDesc": "Mobi Had ONE Job... AGAIN! 🏀🤣 ¡Descubre el cortometraje más reciente de Mobi y Torik!", "filmButton": "MIRA Y SUSCRÍBETE", "coffeeKicker": "DETRÁS DE LAS RISAS", "coffeeTitle": "CADA CORTO<br>LLEVA DEDICACIÓN.", "coffeeDesc": "Cada película de Mobi y Torik requiere tiempo, creatividad y recursos. Tu apoyo marca la diferencia.", "coffeeButton": "APÓYANOS EN BUY ME A COFFEE", "paypalKicker": "AYÚDANOS A CRECER", "paypalTitle": "PEQUEÑO APOYO.<br>GRANDES SONRISAS.", "paypalDesc": "Con tu apoyo, espero mejorar la calidad de producción y dar vida a nuevas aventuras de Mobi y Torik.", "paypalButton": "APÓYANOS CON PAYPAL"}, "fr": {"filmKicker": "DERNIÈRE AVENTURE · À VOIR", "filmTitle": "UNE MISSION.<br>UN CHAOS TOTAL.", "filmDesc": "Mobi Had ONE Job... AGAIN! 🏀🤣 Découvrez le dernier court métrage de Mobi et Torik.", "filmButton": "REGARDER ET S’ABONNER", "coffeeKicker": "DERRIÈRE LES RIRES", "coffeeTitle": "CHAQUE FILM<br>DEMANDE DU CŒUR.", "coffeeDesc": "Chaque film de Mobi et Torik demande du temps, de la créativité et des ressources. Votre soutien compte.", "coffeeButton": "NOUS SOUTENIR SUR BUY ME A COFFEE", "paypalKicker": "AIDEZ-NOUS À GRANDIR", "paypalTitle": "PETIT SOUTIEN.<br>GRANDS SOURIRES.", "paypalDesc": "Grâce à votre soutien, j’espère améliorer la qualité de production et créer de nouvelles aventures de Mobi et Torik.", "paypalButton": "NOUS SOUTENIR AVEC PAYPAL"}, "ko": {"filmKicker": "최신 작품 · 지금 감상하세요", "filmTitle": "단 하나의 임무.<br>끝없는 소동.", "filmDesc": "Mobi Had ONE Job... AGAIN! 🏀🤣 모비와 토릭의 최신 단편을 만나보세요.", "filmButton": "시청하고 구독하기", "coffeeKicker": "웃음 뒤의 노력", "coffeeTitle": "모든 작품에는<br>정성이 담겨 있어요.", "coffeeDesc": "모비와 토릭의 모든 작품에는 시간과 창의력, 제작 비용이 들어갑니다. 여러분의 응원은 큰 힘이 됩니다.", "coffeeButton": "BUY ME A COFFEE로 후원", "paypalKicker": "더 큰 소동을 함께", "paypalTitle": "작은 후원.<br>큰 웃음.", "paypalDesc": "여러분의 후원으로 제작 품질을 높이고 모비와 토릭의 더 멋진 모험을 선보이고 싶습니다.", "paypalButton": "PAYPAL로 후원"}, "ja": {"filmKicker": "最新作 · 公開中", "filmTitle": "たった一つの仕事。<br>終わらない大騒動。", "filmDesc": "Mobi Had ONE Job... AGAIN! 🏀🤣 モビとトリクの最新ショートフィルムをご覧ください。", "filmButton": "視聴＆チャンネル登録", "coffeeKicker": "笑いの舞台裏", "coffeeTitle": "一本一本に<br>想いを込めて。", "coffeeDesc": "モビとトリクの作品には時間、創造力、制作費が必要です。皆さまの応援が大きな力になります。", "coffeeButton": "BUY ME A COFFEEで応援", "paypalKicker": "さらなる冒険のために", "paypalTitle": "小さな応援。<br>大きな笑顔。", "paypalDesc": "皆さまのご支援で制作の質を高め、モビとトリクのより楽しい冒険を届けたいと思っています。", "paypalButton": "PAYPALで応援"}};
+const copy={"en":{"filmKicker":"NEW WIDESCREEN FILM · NOW SHOWING","filmTitle":"BORN TO RIDE.<br>WRONG TURN.","filmDesc":"Torik takes the handlebars, Mobi takes the sidecar, and the living room becomes their highway.","filmButton":"WATCH THE NEW FILM","coffeeKicker":"MORE LAUGHS · MORE CHAOS","coffeeTitle":"ONE JOB.<br>ENDLESS CHAOS.","coffeeDesc":"Mobi had ONE job... AGAIN! 🏀🤣 More basketball chaos with your favorite duo.","coffeeButton":"WATCH & SUBSCRIBE","paypalKicker":"HELP US GROW THE CHAOS","paypalTitle":"SMALL SUPPORT.<br>BIG SMILES.","paypalDesc":"With your support, I hope to improve production quality and bring even better Mobi & Torik adventures to life.","paypalButton":"SUPPORT US WITH PAYPAL"},"pt-BR":{"filmKicker":"NOVO FILME EM TELA AMPLA · ASSISTA AGORA","filmTitle":"NASCIDOS PARA PILOTAR.<br>CURVA ERRADA.","filmDesc":"Torik vai no guidão, Mobi no sidecar, e a sala vira a estrada deles.","filmButton":"ASSISTA AO NOVO FILME","coffeeKicker":"MAIS RISADAS · MAIS CONFUSÃO","coffeeTitle":"UMA TAREFA.<br>CAOS SEM FIM.","coffeeDesc":"Mobi tinha uma única tarefa... DE NOVO! 🏀🤣 Mais confusão no basquete com Mobi e Torik.","coffeeButton":"ASSISTA E INSCREVA-SE","paypalKicker":"AJUDE O CAOS A CRESCER","paypalTitle":"PEQUENO APOIO.<br>GRANDES SORRISOS.","paypalDesc":"Com seu apoio, espero melhorar a qualidade das produções e criar aventuras ainda melhores de Mobi & Torik.","paypalButton":"APOIE COM PAYPAL"},"es":{"filmKicker":"NUEVA PELÍCULA EN PANTALLA ANCHA · YA DISPONIBLE","filmTitle":"NACIDOS PARA RODAR.<br>GIRO EQUIVOCADO.","filmDesc":"Torik lleva el manillar, Mobi va en el sidecar y la sala se convierte en su autopista.","filmButton":"MIRA LA NUEVA PELÍCULA","coffeeKicker":"MÁS RISAS · MÁS CAOS","coffeeTitle":"UNA TAREA.<br>CAOS SIN FIN.","coffeeDesc":"¡Mobi solo tenía una tarea... OTRA VEZ! 🏀🤣 Más caos de básquet con Mobi y Torik.","coffeeButton":"MIRA Y SUSCRÍBETE","paypalKicker":"AYÚDANOS A CRECER","paypalTitle":"PEQUEÑO APOYO.<br>GRANDES SONRISAS.","paypalDesc":"Con tu apoyo, espero mejorar la calidad de producción y dar vida a nuevas aventuras de Mobi y Torik.","paypalButton":"APÓYANOS CON PAYPAL"},"fr":{"filmKicker":"NOUVEAU FILM GRAND ÉCRAN · À VOIR","filmTitle":"NÉS POUR ROULER.<br>MAUVAIS VIRAGE.","filmDesc":"Torik tient le guidon, Mobi prend le side-car, et le salon devient leur autoroute.","filmButton":"VOIR LE NOUVEAU FILM","coffeeKicker":"ENCORE PLUS DE RIRES","coffeeTitle":"UNE MISSION.<br>UN CHAOS TOTAL.","coffeeDesc":"Mobi n’avait qu’une mission… ENCORE ! 🏀🤣 Retrouvez Mobi et Torik pour plus de basket et de gags.","coffeeButton":"REGARDER ET S’ABONNER","paypalKicker":"AIDEZ-NOUS À GRANDIR","paypalTitle":"PETIT SOUTIEN.<br>GRANDS SOURIRES.","paypalDesc":"Grâce à votre soutien, j’espère améliorer la qualité de production et créer de nouvelles aventures de Mobi et Torik.","paypalButton":"NOUS SOUTENIR AVEC PAYPAL"},"ko":{"filmKicker":"새 와이드스크린 작품 · 지금 감상하세요","filmTitle":"달릴 운명이었지만.<br>방향은 틀렸어.","filmDesc":"토릭은 핸들을 잡고, 모비는 사이드카에 탄 채 거실을 자신들만의 도로로 만들어 버립니다.","filmButton":"새 영상 보기","coffeeKicker":"더 많은 웃음 · 더 큰 소동","coffeeTitle":"단 하나의 임무.<br>끝없는 소동.","coffeeDesc":"모비에게 주어진 임무는 단 하나였는데… 또 사고를 쳤어요! 🏀🤣 모비와 토릭의 농구 소동을 만나보세요.","coffeeButton":"시청하고 구독하기","paypalKicker":"더 큰 소동을 함께","paypalTitle":"작은 후원.<br>큰 웃음.","paypalDesc":"여러분의 후원으로 제작 품질을 높이고 모비와 토릭의 더 멋진 모험을 선보이고 싶습니다.","paypalButton":"PAYPAL로 후원"},"ja":{"filmKicker":"新しいワイドスクリーン作品 · 公開中","filmTitle":"走る運命。<br>でも曲がる場所を間違えた。","filmDesc":"トリクがハンドルを握り、モビはサイドカーへ。リビングがふたりだけのハイウェイに変わります。","filmButton":"新作を見る","coffeeKicker":"もっと笑って · もっと大騒ぎ","coffeeTitle":"たった一つの仕事。<br>終わらない大騒動。","coffeeDesc":"モビの仕事はたった一つだったのに…また大騒動！🏀🤣 モビとトリクのバスケコメディをどうぞ。","coffeeButton":"視聴＆チャンネル登録","paypalKicker":"さらなる冒険のために","paypalTitle":"小さな応援。<br>大きな笑顔。","paypalDesc":"皆さまのご支援で制作の質を高め、モビとトリクのより楽しい冒険を届けたいと思っています。","paypalButton":"PAYPALで応援"}};
 let active=0,elapsed=0,last=0,hover=false,focus=false,manualPause=false;
 const duration=7000,reduced=window.matchMedia('(prefers-reduced-motion: reduce)').matches;
 function localize(){let lang=document.documentElement.lang||'en';if(lang.toLowerCase()==='pt-br'||lang.toLowerCase()==='pt')lang='pt-BR';else lang=lang.split('-')[0].toLowerCase();const dict=copy[lang]||copy.en;root.querySelectorAll('[data-banner-text]').forEach(el=>{const key=el.dataset.bannerText;if(dict[key])el.innerHTML=dict[key]});}
