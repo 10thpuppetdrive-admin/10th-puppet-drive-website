@@ -248,6 +248,26 @@
 #tpd-cinema.tpd-approved-english .tpd-slide[data-idx="0"]:after{display:none}
 /* Keep the exact movie and button links functional even though artwork has baked-in text. */
 #tpd-cinema.tpd-approved-english .tpd-slide[data-idx="0"] .tpd-slide-link{z-index:3}
+/* Mobile only: display the complete approved artwork without stretching it.
+   The other two carousel slides keep their existing fixed-height presentation. */
+@media (max-width:640px) {
+  #tpd-cinema .tpd-stage:has(.tpd-slide[data-idx="0"].active) {
+    height:auto;
+    aspect-ratio: 3.25 / 1;
+  }
+  #tpd-cinema .tpd-slide[data-idx="0"] .tpd-approved-art {
+    object-fit:contain;
+    object-position:center;
+  }
+  #tpd-cinema .tpd-stage:has(.tpd-slide[data-idx="0"].active) .tpd-controls {
+    right:6px;
+    bottom:5px;
+  }
+  #tpd-cinema .tpd-stage:has(.tpd-slide[data-idx="0"].active) .tpd-pause {
+    bottom:5px;
+    left:6px;
+  }
+}
 /* Localized layout stays the same; no changes to other two rotating banners. */
 </style>
 </head>
