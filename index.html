@@ -248,7 +248,34 @@
 #tpd-cinema.tpd-approved-english .tpd-slide[data-idx="0"]:after{display:none}
 /* Keep the exact movie and button links functional even though artwork has baked-in text. */
 #tpd-cinema.tpd-approved-english .tpd-slide[data-idx="0"] .tpd-slide-link{z-index:3}
-/* Localized layout stays the same; no changes to other two rotating banners. */
+/* V22: Non-English languages use the SAME approved artwork as English.
+   Cover the artwork's baked-in English lettering with the localized text panel.
+   This avoids reliance on the missing banner-senna-original.jpg asset. */
+#tpd-cinema:not(.tpd-approved-english) .tpd-slide[data-idx="0"] .tpd-approved-art {
+  display:block;
+}
+#tpd-cinema:not(.tpd-approved-english) .tpd-slide[data-idx="0"] .tpd-photo {
+  display:none;
+}
+#tpd-cinema:not(.tpd-approved-english) .tpd-slide[data-idx="0"]:after {
+  display:block;
+  background:linear-gradient(90deg,
+    #12141e 0%,#12141e 44%,rgba(18,20,30,.98) 50%,
+    rgba(18,20,30,.80) 58%,rgba(18,20,30,.28) 69%,transparent 82%);
+}
+#tpd-cinema:not(.tpd-approved-english) .tpd-slide[data-idx="0"] .tpd-copy {
+  width:54%;
+}
+@media(max-width:640px) {
+  #tpd-cinema:not(.tpd-approved-english) .tpd-slide[data-idx="0"]:after {
+    background:linear-gradient(90deg,#12141e 0%,#12141e 40%,
+      rgba(18,20,30,.97) 55%,rgba(18,20,30,.65) 72%,transparent 100%);
+  }
+  #tpd-cinema:not(.tpd-approved-english) .tpd-slide[data-idx="0"] .tpd-copy {
+    width:75%;
+  }
+}
+/* The other two rotating banners and approved English appearance stay unchanged. */
 </style>
 </head>
 <body class="bg-zinc-950 text-zinc-100 font-sans antialiased selection:bg-amber-500 selection:text-black">
@@ -312,7 +339,7 @@
     
 <!-- BEGIN: Cinematic Showcase V6 (full bleed above Welcome / hero) -->
 <section id="tpd-cinema" aria-label="Mobi and Torik latest film and support showcase">
-  <div class="tpd-back active" data-bg="0" style="background-image:url('assets/banner-senna-original.jpg?v=20261212')"></div>
+  <div class="tpd-back active" data-bg="0" style="background-image:url('assets/banner-senna-approved.webp?v=20261212-approved')"></div>
   <div class="tpd-back" data-bg="1" style="background-image:url('assets/banner-one-job.jpg?v=20261206-v15')"></div>
   <div class="tpd-back" data-bg="2" style="background-image:url('assets/banner-paypal-support.jpg?v=20261206-v17')"></div>
   <div class="tpd-stage" aria-roledescription="carousel" aria-label="Latest film and support options">
