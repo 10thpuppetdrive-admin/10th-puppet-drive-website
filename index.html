@@ -236,8 +236,8 @@
 
 <style id="tpd-approved-banner-only">
 /* Only the approved first carousel slide. All other slides retain original site styles.
-   English: exact approved artwork with lettering baked in, fully clickable via existing slide link.
-   Five other languages: native live translated copy on the existing original unaltered photo. */
+   All languages: the exact same approved English artwork with lettering baked in.
+   Translations elsewhere in the site and the other slides remain unchanged. */
 #tpd-cinema .tpd-slide[data-idx="0"] .tpd-approved-art {
   display:none;position:absolute;inset:0;width:100%;height:100%;object-fit:fill;
   z-index:0;pointer-events:none;
@@ -248,34 +248,7 @@
 #tpd-cinema.tpd-approved-english .tpd-slide[data-idx="0"]:after{display:none}
 /* Keep the exact movie and button links functional even though artwork has baked-in text. */
 #tpd-cinema.tpd-approved-english .tpd-slide[data-idx="0"] .tpd-slide-link{z-index:3}
-/* V22: Non-English languages use the SAME approved artwork as English.
-   Cover the artwork's baked-in English lettering with the localized text panel.
-   This avoids reliance on the missing banner-senna-original.jpg asset. */
-#tpd-cinema:not(.tpd-approved-english) .tpd-slide[data-idx="0"] .tpd-approved-art {
-  display:block;
-}
-#tpd-cinema:not(.tpd-approved-english) .tpd-slide[data-idx="0"] .tpd-photo {
-  display:none;
-}
-#tpd-cinema:not(.tpd-approved-english) .tpd-slide[data-idx="0"]:after {
-  display:block;
-  background:linear-gradient(90deg,
-    #12141e 0%,#12141e 44%,rgba(18,20,30,.98) 50%,
-    rgba(18,20,30,.80) 58%,rgba(18,20,30,.28) 69%,transparent 82%);
-}
-#tpd-cinema:not(.tpd-approved-english) .tpd-slide[data-idx="0"] .tpd-copy {
-  width:54%;
-}
-@media(max-width:640px) {
-  #tpd-cinema:not(.tpd-approved-english) .tpd-slide[data-idx="0"]:after {
-    background:linear-gradient(90deg,#12141e 0%,#12141e 40%,
-      rgba(18,20,30,.97) 55%,rgba(18,20,30,.65) 72%,transparent 100%);
-  }
-  #tpd-cinema:not(.tpd-approved-english) .tpd-slide[data-idx="0"] .tpd-copy {
-    width:75%;
-  }
-}
-/* The other two rotating banners and approved English appearance stay unchanged. */
+/* Localized layout stays the same; no changes to other two rotating banners. */
 </style>
 </head>
 <body class="bg-zinc-950 text-zinc-100 font-sans antialiased selection:bg-amber-500 selection:text-black">
@@ -339,7 +312,7 @@
     
 <!-- BEGIN: Cinematic Showcase V6 (full bleed above Welcome / hero) -->
 <section id="tpd-cinema" aria-label="Mobi and Torik latest film and support showcase">
-  <div class="tpd-back active" data-bg="0" style="background-image:url('assets/banner-senna-approved.webp?v=20261212-approved')"></div>
+  <div class="tpd-back active" data-bg="0" style="background-image:url('assets/banner-senna-original.jpg?v=20261212')"></div>
   <div class="tpd-back" data-bg="1" style="background-image:url('assets/banner-one-job.jpg?v=20261206-v15')"></div>
   <div class="tpd-back" data-bg="2" style="background-image:url('assets/banner-paypal-support.jpg?v=20261206-v17')"></div>
   <div class="tpd-stage" aria-roledescription="carousel" aria-label="Latest film and support options">
@@ -1384,7 +1357,7 @@ const slides=[...root.querySelectorAll('.tpd-slide')],backs=[...root.querySelect
 const copy={"en":{"filmKicker":"NEW WIDESCREEN FILM · NOW SHOWING","filmTitle":"SOME LEGENDS<br>NEVER LEAVE<br>THE TRACK","filmDesc":"Mobi & Torik honor a legend who will never be forgotten. 💛💚","filmButton":"WATCH THE NEW FILM","coffeeKicker":"MORE LAUGHS · MORE CHAOS","coffeeTitle":"ONE JOB.<br>ENDLESS CHAOS.","coffeeDesc":"Mobi had ONE job... AGAIN! 🏀🤣 More basketball chaos with your favorite duo.","coffeeButton":"WATCH & SUBSCRIBE","paypalKicker":"HELP US GROW THE CHAOS","paypalTitle":"SMALL SUPPORT.<br>BIG SMILES.","paypalDesc":"With your support, I hope to improve production quality and bring even better Mobi & Torik adventures to life.","paypalButton":"SUPPORT US WITH PAYPAL"},"pt-BR":{"filmKicker":"NOVO FILME EM TELA AMPLA · ASSISTA AGORA","filmTitle":"ALGUMAS LENDAS<br>NUNCA DEIXAM<br>AS PISTAS","filmDesc":"Mobi e Torik homenageiam uma lenda que jamais será esquecida. 💛💚","filmButton":"ASSISTA AO NOVO FILME","coffeeKicker":"MAIS RISADAS · MAIS CONFUSÃO","coffeeTitle":"UMA TAREFA.<br>CAOS SEM FIM.","coffeeDesc":"Mobi tinha uma única tarefa... DE NOVO! 🏀🤣 Mais confusão no basquete com Mobi e Torik.","coffeeButton":"ASSISTA E INSCREVA-SE","paypalKicker":"AJUDE O CAOS A CRESCER","paypalTitle":"PEQUENO APOIO.<br>GRANDES SORRISOS.","paypalDesc":"Com seu apoio, espero melhorar a qualidade das produções e criar aventuras ainda melhores de Mobi & Torik.","paypalButton":"APOIE COM PAYPAL"},"es":{"filmKicker":"NUEVA PELÍCULA EN PANTALLA ANCHA · YA DISPONIBLE","filmTitle":"ALGUNAS LEYENDAS<br>NUNCA ABANDONAN<br>LA PISTA","filmDesc":"Mobi y Torik rinden homenaje a una leyenda que nunca será olvidada. 💛💚","filmButton":"MIRA LA NUEVA PELÍCULA","coffeeKicker":"MÁS RISAS · MÁS CAOS","coffeeTitle":"UNA TAREA.<br>CAOS SIN FIN.","coffeeDesc":"¡Mobi solo tenía una tarea... OTRA VEZ! 🏀🤣 Más caos de básquet con Mobi y Torik.","coffeeButton":"MIRA Y SUSCRÍBETE","paypalKicker":"AYÚDANOS A CRECER","paypalTitle":"PEQUEÑO APOYO.<br>GRANDES SONRISAS.","paypalDesc":"Con tu apoyo, espero mejorar la calidad de producción y dar vida a nuevas aventuras de Mobi y Torik.","paypalButton":"APÓYANOS CON PAYPAL"},"fr":{"filmKicker":"NOUVEAU FILM GRAND ÉCRAN · À VOIR","filmTitle":"CERTAINES LÉGENDES<br>NE QUITTENT JAMAIS<br>LA PISTE","filmDesc":"Mobi et Torik rendent hommage à une légende qui ne sera jamais oubliée. 💛💚","filmButton":"VOIR LE NOUVEAU FILM","coffeeKicker":"ENCORE PLUS DE RIRES","coffeeTitle":"UNE MISSION.<br>UN CHAOS TOTAL.","coffeeDesc":"Mobi n’avait qu’une mission… ENCORE ! 🏀🤣 Retrouvez Mobi et Torik pour plus de basket et de gags.","coffeeButton":"REGARDER ET S’ABONNER","paypalKicker":"AIDEZ-NOUS À GRANDIR","paypalTitle":"PETIT SOUTIEN.<br>GRANDS SOURIRES.","paypalDesc":"Grâce à votre soutien, j’espère améliorer la qualité de production et créer de nouvelles aventures de Mobi et Torik.","paypalButton":"NOUS SOUTENIR AVEC PAYPAL"},"ko":{"filmKicker":"새 와이드스크린 작품 · 지금 감상하세요","filmTitle":"어떤 전설은<br>영원히 트랙을<br>떠나지 않습니다","filmDesc":"Mobi와 Torik은 영원히 잊히지 않을 전설을 기립니다. 💛💚","filmButton":"새 영상 보기","coffeeKicker":"더 많은 웃음 · 더 큰 소동","coffeeTitle":"단 하나의 임무.<br>끝없는 소동.","coffeeDesc":"모비에게 주어진 임무는 단 하나였는데… 또 사고를 쳤어요! 🏀🤣 모비와 토릭의 농구 소동을 만나보세요.","coffeeButton":"시청하고 구독하기","paypalKicker":"더 큰 소동을 함께","paypalTitle":"작은 후원.<br>큰 웃음.","paypalDesc":"여러분의 후원으로 제작 품질을 높이고 모비와 토릭의 더 멋진 모험을 선보이고 싶습니다.","paypalButton":"PAYPAL로 후원"},"ja":{"filmKicker":"新しいワイドスクリーン作品 · 公開中","filmTitle":"伝説はいつまでも<br>サーキットを<br>走り続ける","filmDesc":"MobiとTorikは決して忘れられない伝説に敬意を表します。💛💚","filmButton":"新作を見る","coffeeKicker":"もっと笑って · もっと大騒ぎ","coffeeTitle":"たった一つの仕事。<br>終わらない大騒動。","coffeeDesc":"モビの仕事はたった一つだったのに…また大騒動！🏀🤣 モビとトリクのバスケコメディをどうぞ。","coffeeButton":"視聴＆チャンネル登録","paypalKicker":"さらなる冒険のために","paypalTitle":"小さな応援。<br>大きな笑顔。","paypalDesc":"皆さまのご支援で制作の質を高め、モビとトリクのより楽しい冒険を届けたいと思っています。","paypalButton":"PAYPALで応援"}};
 let active=0,elapsed=0,last=0,hover=false,focus=false,manualPause=false;
 const duration=7000,reduced=window.matchMedia('(prefers-reduced-motion: reduce)').matches;
-function localize(){let lang=document.documentElement.lang||'en';if(lang.toLowerCase()==='pt-br'||lang.toLowerCase()==='pt')lang='pt-BR';else lang=lang.split('-')[0].toLowerCase();const dict=copy[lang]||copy.en;root.classList.toggle('tpd-approved-english',lang==='en');root.querySelectorAll('[data-banner-text]').forEach(el=>{const key=el.dataset.bannerText;if(dict[key])el.innerHTML=dict[key]});}
+function localize(){let lang=document.documentElement.lang||'en';if(lang.toLowerCase()==='pt-br'||lang.toLowerCase()==='pt')lang='pt-BR';else lang=lang.split('-')[0].toLowerCase();const dict=copy[lang]||copy.en;root.classList.add('tpd-approved-english');root.querySelectorAll('[data-banner-text]').forEach(el=>{const key=el.dataset.bannerText;if(dict[key])el.innerHTML=dict[key]});}
 function show(n){active=(n+slides.length)%slides.length;elapsed=0;slides.forEach((s,i)=>{const on=i===active;s.classList.toggle('active',on);s.setAttribute('aria-hidden',String(!on));s.querySelectorAll('a,button').forEach(el=>{el.tabIndex=on?0:-1})});backs.forEach((s,i)=>s.classList.toggle('active',i===active));dots.forEach((s,i)=>{s.classList.toggle('active',i===active);s.setAttribute('aria-pressed',String(i===active))});fill.style.width='0%'}
 root.querySelector('[data-banner-prev]').addEventListener('click',()=>show(active-1));root.querySelector('[data-banner-next]').addEventListener('click',()=>show(active+1));dots.forEach((d,i)=>d.addEventListener('click',()=>show(i)));
 root.addEventListener('mouseenter',()=>hover=true);root.addEventListener('mouseleave',()=>hover=false);root.addEventListener('focusin',()=>focus=true);root.addEventListener('focusout',e=>{if(!root.contains(e.relatedTarget))focus=false});
